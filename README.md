@@ -13,10 +13,10 @@ Current focus
 
 Connect
 
-- Email: "vijayvatthara@gmail.com" (mailto:vijayvatthara@gmail.com)
-- LinkedIn: "linkedin.com/in/vijayvatthara" (https://www.linkedin.com/in/vijayvatthara/)
-- LeetCode: "leetcode.com/u/vijayvatthara" (https://leetcode.com/u/vijayvatthara/)
-- Codeforces: "codeforces.com/profile/vijayvatthara" (https://codeforces.com/profile/vijayvatthara)
+- Email: vijayvatthara@gmail.com
+- LinkedIn: https://www.linkedin.com/in/vijayvatthara
+- LeetCode: https://leetcode.com/u/vijayvatthara
+- Codeforces: https://codeforces.com/profile/vijayvatthara
 
 Interests
 
