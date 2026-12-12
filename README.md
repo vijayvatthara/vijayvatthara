@@ -1,27 +1,29 @@
 Hi, I'm Vijay 👋
 
-I'm a B.Tech Information Technology student interested in backend software engineering and applied AI.
+🔴 Build · 🟠 Learn · 🟡 Improve
 
-I’m currently strengthening my Python foundations and learning backend development with FastAPI. I’m interested in understanding how reliable APIs and useful AI-powered applications are designed, built, and tested.
+B.Tech Information Technology student focused on Python backend engineering and applied AI.
+
+Currently strengthening my Python fundamentals and learning FastAPI. Interested in building reliable APIs and practical AI-powered applications.
 
 Current focus
 
-- Python and backend engineering fundamentals
+- Python and backend engineering
 - FastAPI and REST API development
-- Data structures, problem solving, and core computer science
-- Applied AI / GenAI applications
+- Data structures and core computer science
+- Applied AI / Generative AI
 
 Connect
 
-- Email: "vijayvatthara@gmail.com" (mailto:vijayvatthara@gmail.com)
-- LinkedIn: "linkedin.com/in/vijayvatthara" (https://www.linkedin.com/in/vijayvatthara)
-- LeetCode: "vijayvatthara" (https://leetcode.com/u/vijayvatthara/)
-- Codeforces: "vijayvatthara" (https://codeforces.com/profile/vijayvatthara)
+""Email" (https://img.shields.io/badge/Email-DC2626?style=flat-square&logo=gmail&logoColor=white)" (mailto:vijayvatthara@gmail.com)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-F97316?style=flat-square&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/vijayvatthara/)
+""LeetCode" (https://img.shields.io/badge/LeetCode-FACC15?style=flat-square&logo=leetcode&logoColor=black)" (https://leetcode.com/u/vijayvatthara/)
+""Codeforces" (https://img.shields.io/badge/Codeforces-EA580C?style=flat-square&logo=codeforces&logoColor=white)" (https://codeforces.com/profile/vijayvatthara)
 
-A little beyond code
+Beyond code
 
-When I'm away from coding, I'm probably gaming.
+I enjoy gaming when I'm away from technology.
 
 ---
 
-Learning by building, testing, and improving one step at a time.
+Learning by building, testing, and improving.
