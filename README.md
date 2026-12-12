@@ -1,29 +1,23 @@
-Hi, I'm Vijay 👋
+Hi, I'm Vijay
 
-🔴 Build · 🟠 Learn · 🟡 Improve
+I'm a B.Tech Information Technology student interested in backend software engineering and applied AI.
 
-B.Tech Information Technology student focused on Python backend engineering and applied AI.
-
-Currently strengthening my Python fundamentals and learning FastAPI. Interested in building reliable APIs and practical AI-powered applications.
+I'm currently strengthening my Python foundations and learning backend development with FastAPI. My goal is to build reliable APIs and practical AI-powered applications.
 
 Current focus
 
-- Python and backend engineering
+- Python and backend engineering fundamentals
 - FastAPI and REST API development
 - Data structures and core computer science
-- Applied AI / Generative AI
+- Applied AI and Generative AI
 
 Connect
 
-""Email" (https://img.shields.io/badge/Email-DC2626?style=flat-square&logo=gmail&logoColor=white)" (mailto:vijayvatthara@gmail.com)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-F97316?style=flat-square&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/vijayvatthara/)
-""LeetCode" (https://img.shields.io/badge/LeetCode-FACC15?style=flat-square&logo=leetcode&logoColor=black)" (https://leetcode.com/u/vijayvatthara/)
-""Codeforces" (https://img.shields.io/badge/Codeforces-EA580C?style=flat-square&logo=codeforces&logoColor=white)" (https://codeforces.com/profile/vijayvatthara)
+- Email: "vijayvatthara@gmail.com" (mailto:vijayvatthara@gmail.com)
+- LinkedIn: "linkedin.com/in/vijayvatthara" (https://www.linkedin.com/in/vijayvatthara/)
+- LeetCode: "leetcode.com/u/vijayvatthara" (https://leetcode.com/u/vijayvatthara/)
+- Codeforces: "codeforces.com/profile/vijayvatthara" (https://codeforces.com/profile/vijayvatthara)
 
-Beyond code
+Interests
 
-I enjoy gaming when I'm away from technology.
-
----
-
-Learning by building, testing, and improving.
+Gaming and technology.
